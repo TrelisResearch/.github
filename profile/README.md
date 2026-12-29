@@ -10,6 +10,6 @@ Trelis trains speech models, runs a speech data preparation and inference API, b
 
 ## Company
 
-Trelis LTD is an Irish company based in Blackrock, Dublin, led by [Ronan McGovern](https://ronanmcgovern.com). Company registration 705524, Irish VAT IE3808855SH.
+Trelis LTD is an Irish company based in Blackrock, Dublin, led by [Ronan McGovern](https://ronanmcgovern.substack.com). Company registration 705524, Irish VAT IE3808855SH.
 
 Contact hello@trelis.com. See [security and SOC 2](https://trelis.com/security/) and [service status](https://status.trelis.com).
